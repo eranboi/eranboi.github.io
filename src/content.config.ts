@@ -83,8 +83,9 @@ const games = defineCollection({
         // Lower numbers are listed first; unordered games follow.
         order: z.number().optional(),
         cover: z.string().optional(),
-        // Wide art (subject on the left) behind the wishlist call-to-action.
+        // Wide art behind the wishlist call-to-action; the copy sits on the side opposite its subject.
         banner: z.string().optional(),
+        bannerSubject: z.enum(['left', 'right']).optional(),
         bannerMobile: z.string().optional(),
     }),
 });

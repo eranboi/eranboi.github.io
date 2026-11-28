@@ -11,6 +11,7 @@ featured: true
 order: 1
 cover: "/images/feed-the-pond/cover.webp"
 banner: "/images/feed-the-pond/branding/library-hero.webp"
+bannerSubject: "right"
 bannerMobile: "/images/feed-the-pond/branding/capsule-header.webp"
 
 pressKitData:
@@ -29,7 +30,7 @@ pressKitData:
   downloads:
     - label: "everything"
       href: "/downloads/feed-the-pond/feed-the-pond-presskit.zip"
-      size: "32 MB"
+      size: "33 MB"
     - label: "screenshots"
       href: "/downloads/feed-the-pond/feed-the-pond-screenshots.zip"
       size: "13 MB"
@@ -38,7 +39,7 @@ pressKitData:
       size: "11 MB"
     - label: "logos & key art"
       href: "/downloads/feed-the-pond/feed-the-pond-branding.zip"
-      size: "7 MB"
+      size: "9 MB"
     - label: "trailer"
       href: "https://github.com/eranboi/presskit/releases/download/feed-the-pond-trailer/feed-the-pond-trailer.mp4"
       size: "279 MB"
@@ -68,9 +69,13 @@ pressKitData:
     - { src: "/images/feed-the-pond/branding/capsule-main.webp", full: "/images/feed-the-pond/branding/capsule-main.png", label: "key art" }
     - { src: "/images/feed-the-pond/branding/key-art-no-logo.webp", full: "/images/feed-the-pond/branding/key-art-no-logo.png", label: "key art (no logo)" }
     - { src: "/images/feed-the-pond/branding/library-hero.webp", full: "/images/feed-the-pond/branding/library-hero.png", label: "wide banner" }
+    - { src: "/images/feed-the-pond/branding/library-hero-background.webp", full: "/images/feed-the-pond/branding/library-hero-background.png", label: "wide banner (background only)" }
     - { src: "/images/feed-the-pond/branding/capsule-header.webp", full: "/images/feed-the-pond/branding/capsule-header.png", label: "header capsule" }
+    - { src: "/images/feed-the-pond/branding/capsule-header-no-logo.webp", full: "/images/feed-the-pond/branding/capsule-header-no-logo.png", label: "header capsule (no logo)" }
     - { src: "/images/feed-the-pond/branding/capsule-vertical.webp", full: "/images/feed-the-pond/branding/capsule-vertical.png", label: "vertical capsule" }
+    - { src: "/images/feed-the-pond/branding/capsule-vertical-no-logo.webp", full: "/images/feed-the-pond/branding/capsule-vertical-no-logo.png", label: "vertical capsule (no logo)" }
     - { src: "/images/feed-the-pond/branding/library-capsule.webp", full: "/images/feed-the-pond/branding/library-capsule.png", label: "library capsule" }
+    - { src: "/images/feed-the-pond/branding/library-capsule-no-logo.webp", full: "/images/feed-the-pond/branding/library-capsule-no-logo.png", label: "library capsule (no logo)" }
   brandingZip: "/downloads/feed-the-pond/feed-the-pond-branding.zip"
 
   trailerUrl: "https://www.youtube.com/embed/_BQ-dWVn0MY"

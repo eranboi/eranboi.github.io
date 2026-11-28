@@ -2,16 +2,18 @@
 interface Props {
   title: string;
   steamUrl: string;
-  /** Wide art with its subject on the left; the copy sits over the right side. */
+  /** Wide art; the copy sits over the side opposite its subject. */
   banner?: string;
+  /** Which side of `banner` the subject is on (default left). */
+  bannerSubject?: 'left' | 'right';
   /** Shown instead of `banner` on narrow screens, where the art sits above the copy (e.g. a logo capsule). */
   bannerMobile?: string;
 }
 
-const { title, steamUrl, banner, bannerMobile } = Astro.props;
+const { title, steamUrl, banner, bannerSubject = 'left', bannerMobile } = Astro.props;
 ---
 
-<a href={steamUrl} target="_blank" rel="noopener" class:list={['wishlist', banner && 'has-banner']}>
+<a href={steamUrl} target="_blank" rel="noopener" class:list={['wishlist', banner && 'has-banner', banner && bannerSubject === 'right' && 'subject-right']}>
   {banner && (
     <picture>
       {bannerMobile && <source media="(max-width: 640px)" srcset={bannerMobile} />}
@@ -85,6 +87,24 @@ const { title, steamUrl, banner, bannerMobile } = Astro.props;
     z-index: -1;
     background: linear-gradient(
       to right,
+      transparent 30%,
+      rgba(10, 10, 10, 0.72) 55%,
+      rgba(10, 10, 10, 0.92) 100%
+    );
+  }
+
+  /* Subject on the right: copy moves to the left. */
+  .subject-right {
+    justify-content: flex-start;
+  }
+
+  .subject-right .art {
+    object-position: right center;
+  }
+
+  .subject-right::before {
+    background: linear-gradient(
+      to left,
       transparent 30%,
       rgba(10, 10, 10, 0.72) 55%,
       rgba(10, 10, 10, 0.92) 100%
