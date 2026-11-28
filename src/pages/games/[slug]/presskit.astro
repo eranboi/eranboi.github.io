@@ -66,7 +66,7 @@ const sections = [
     <a href={`/games/${game.id}`} class="back">← back to {data.title.toLowerCase()}</a>
 
     {pk.hero ? (
-      <div class="hero">
+      <div class:list={['hero', data.bannerSubject === 'right' && 'subject-right']}>
         <img class="hero-art" src={pk.hero} alt="" />
         {pk.heroLogo && <img class="hero-logo" src={pk.heroLogo} alt={data.title} />}
       </div>
@@ -333,6 +333,11 @@ const sections = [
     z-index: 1;
   }
 
+  /* Art subject on the right: logo goes in the open space on the left. */
+  .hero.subject-right .hero-logo {
+    left: 32%;
+  }
+
   @media (max-width: 600px) {
     .hero {
       aspect-ratio: 16 / 9;
@@ -343,6 +348,12 @@ const sections = [
     .hero-logo {
       left: 62%;
       width: 58%;
+    }
+    .hero.subject-right .hero-art {
+      object-position: 85% center;
+    }
+    .hero.subject-right .hero-logo {
+      left: 34%;
     }
   }
 
